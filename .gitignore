@@ -1,0 +1,6 @@
+# runtime working dir / downloaded upstream package
+stage/
+hidusbf.zip
+*.bak
+restore-point.json
+captured-profile.json
