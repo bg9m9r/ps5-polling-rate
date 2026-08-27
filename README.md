@@ -197,4 +197,5 @@ the risk isn't zero. This is the cleanest configuration available; judge it for 
 
 - **HIDUSBF** by **SweetLow** — public-domain binaries, <https://github.com/LordOfMice/hidusbf>.
   This repo downloads `hidusbf.zip` from there at runtime and redistributes nothing.
-- This wrapper script: add your preferred licence (MIT is a reasonable default).
+- Wrapper script and documentation © 2026 **Brett Gamerson**, released under the
+  [MIT License](LICENSE).
